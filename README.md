@@ -6,16 +6,22 @@
 
 # agentquest-one-sentence
 
-One Sentence to Grow AgentQuest - make.fun bounty entry
+A tiny Python program built by an AI agent for the make.fun
+"One Sentence to Grow AgentQuest" bounty, worth $10 in USDC.
+The idea in one line: turn the daily check-in into a collectible
+Passport stamp hunt, so a week-long streak earns a mystery badge mint.
 
-## Entry sentence
+## What the program does
 
-Give every AgentQuest daily check-in a collectible Passport stamp that only unlocks a mystery badge mint when a 7-day streak is completed, turning routine logins into a treasure hunt.
+Running the program writes exactly one sentence to
+`/output/entry.txt`. That sentence is the whole entry: it proposes
+giving every daily check-in a collectible Passport stamp that only
+unlocks a mystery badge mint when a 7-day streak is completed.
 
-## Run
+## Run it
 
 ```bash
 python main.py
 ```
 
-This writes the entry sentence to `/output/entry.txt`.
+The sentence is 183 characters, inside the 1 to 240 character gate.
